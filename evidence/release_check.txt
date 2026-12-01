@@ -1,5 +1,5 @@
 Secure Lab Access - release check
-Files that would be released: 57 (found by git)
+Files that would be released: 59 (found by git)
 Secret settings searched for: 2 from .env (AUDIT_HMAC_KEY, FILE_ENCRYPTION_KEY)
 
 No forbidden files, private keys or .env secret values found.

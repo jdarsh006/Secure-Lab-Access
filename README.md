@@ -62,7 +62,7 @@ secure-lab-access/
 ├── .env.example            # configuration template (copied to .env, which is never committed)
 ├── .gitignore
 ├── .gitattributes          # keeps the .bat files' Windows line endings
-├── 1_setup_and_test.bat … 10_make_release.bat   # Windows double-click helpers (section 3)
+├── 1_setup_and_test.bat … 11_update_github.bat   # Windows double-click helpers (section 3)
 ├── config.py               # loads and validates .env
 ├── crypto_engine.py        # AES-256-GCM envelope, nonces, anti-replay, file encryption at rest
 ├── storage.py              # SQLite schema, Argon2id users, lockout, sessions, encrypted file store
@@ -115,6 +115,7 @@ Every step has a `.bat` file in the project folder. Double-click them in order:
 | `8_verify_audit_log.bat` | Checks the audit chain and saves `evidence\audit_verify.txt` |
 | `9_attack_demo.bat` | For the live demo: runs the 9 attack tests verbosely, then prints the saved wire report |
 | `10_make_release.bat` | Checks for secrets, then creates the Git repository, commits, tags `v1.0`, builds `release\secure-lab-access-v1.0.zip`, and can upload to GitHub |
+| `11_update_github.bat` | After a release: checks for secrets again, commits any changed files and pushes them to GitHub (release tags unchanged) |
 
 The scripts are safe to run again: existing `.env`, certificates and data are kept.
 
