@@ -1,0 +1,6 @@
+SYNTHETIC LAB PROTOCOL v2 (demo data, not a real procedure)
+
+1. Equilibrate the plate reader to 37.0 C for 15 minutes.
+2. Load the 96-well plate; record the plate ID in the run sheet.
+3. Read absorbance at 450 nm; export as CSV.
+4. Upload the CSV to Secure Lab Access as plate-reader-run-01.csv.

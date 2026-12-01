@@ -1,0 +1,10 @@
+Secure Lab Access - release check
+Files that would be released: 57 (found by git)
+Secret settings searched for: 2 from .env (AUDIT_HMAC_KEY, FILE_ENCRYPTION_KEY)
+
+No forbidden files, private keys or .env secret values found.
+
+RESULT: SAFE TO RELEASE
+
+Still check by eye: screenshots and video (this script cannot read images),
+and that no real personal data appears in any document.

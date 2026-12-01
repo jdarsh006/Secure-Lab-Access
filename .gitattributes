@@ -1,0 +1,7 @@
+# Keep Windows batch files with CRLF line endings, or cmd.exe can misread them
+*.bat text eol=crlf
+# Binary files: never change line endings
+*.pdf binary
+*.png binary
+*.bin binary
+*.zip binary

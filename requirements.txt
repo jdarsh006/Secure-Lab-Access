@@ -1,0 +1,14 @@
+# Runtime
+cryptography>=44.0,<51      # AES-256-GCM, HKDF, X.509 / EC keys for the TLS cert script
+argon2-cffi>=23.1,<26        # Argon2id password hashing (salt generated per hash)
+python-dotenv>=1.0,<2        # Load secrets and settings from .env
+
+# Tests (Step 5). The suite runs its own event loop, so pytest-asyncio is not needed.
+pytest>=8.0,<10
+
+# Benchmark chart (optional: benchmark.py still writes the CSV without it)
+matplotlib>=3.8,<4
+
+# Standard library modules also used (nothing to install):
+#   asyncio, ssl (TLS 1.3), sqlite3, secrets, hmac, hashlib, json, struct, cmd, getpass
+# Needs Python 3.11+ (enforced at import) built against OpenSSL 1.1.1+ (for TLS 1.3).

@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-12-01T04:45:53Z",
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "cpu_count": 12,
+  "python": "3.13.17",
+  "openssl": "OpenSSL 3.5.9 29 Sep 2026",
+  "packages": {
+    "cryptography": "50.0.2",
+    "argon2-cffi": "25.1.0",
+    "python-dotenv": "1.2.4",
+    "matplotlib": "3.11.2"
+  },
+  "network": "localhost loopback; client and server in one process",
+  "independent_variable": "file size (bytes)",
+  "dependent_measures": "time per transfer (ms), throughput (MiB/s), byte overhead",
+  "controls": "same chunk size, same keys, same process, random file content, one warm-up login",
+  "sizes": [
+    1024,
+    16384,
+    262144,
+    1048576,
+    4194304,
+    16777216,
+    67108864
+  ],
+  "repeats": 10,
+  "chunk_bytes": 262144
+}

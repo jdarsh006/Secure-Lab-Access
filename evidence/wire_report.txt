@@ -1,0 +1,19 @@
+Capture: evidence\wire_capture.bin (5506 bytes of TCP payload, 1 connection(s))
+
+Connection 1: negotiated TLS 1.3
+  client->server  ApplicationData        6 records
+  client->server  ChangeCipherSpec       1 records
+  client->server  Handshake              1 records
+  server->client  ApplicationData        9 records
+  server->client  ChangeCipherSpec       1 records
+  server->client  Handshake              1 records
+
+Positive control (expected to be visible):
+  visible        'localhost'
+
+Plaintext search (raw bytes, UTF-8):
+  not found      'dar**************'
+  not found      'Hel*********'
+  not found      'abs*************'
+
+RESULT: none of the searched values appear on the wire

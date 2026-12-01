@@ -1,0 +1,43 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.17, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\DARSHAN\OneDrive\Desktop\secure-lab-access\secure-lab-access\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\DARSHAN\OneDrive\Desktop\secure-lab-access\secure-lab-access
+collecting ... collected 35 items
+
+tests/test_scenarios.py::test_s1_valid_access PASSED                     [  2%]
+tests/test_scenarios.py::test_s2_rbac_denied PASSED                      [  5%]
+tests/test_scenarios.py::test_rbac_matrix[READ_RESOURCE-Researcher] PASSED [  8%]
+tests/test_scenarios.py::test_rbac_matrix[READ_RESOURCE-Lab_Manager] PASSED [ 11%]
+tests/test_scenarios.py::test_rbac_matrix[READ_RESOURCE-Admin] PASSED    [ 14%]
+tests/test_scenarios.py::test_rbac_matrix[UPLOAD_RESOURCE-Researcher] PASSED [ 17%]
+tests/test_scenarios.py::test_rbac_matrix[UPLOAD_RESOURCE-Lab_Manager] PASSED [ 20%]
+tests/test_scenarios.py::test_rbac_matrix[UPLOAD_RESOURCE-Admin] PASSED  [ 22%]
+tests/test_scenarios.py::test_rbac_matrix[DELETE_RESOURCE-Researcher] PASSED [ 25%]
+tests/test_scenarios.py::test_rbac_matrix[DELETE_RESOURCE-Lab_Manager] PASSED [ 28%]
+tests/test_scenarios.py::test_rbac_matrix[DELETE_RESOURCE-Admin] PASSED  [ 31%]
+tests/test_scenarios.py::test_rbac_matrix[VIEW_AUDIT_LOGS-Researcher] PASSED [ 34%]
+tests/test_scenarios.py::test_rbac_matrix[VIEW_AUDIT_LOGS-Lab_Manager] PASSED [ 37%]
+tests/test_scenarios.py::test_rbac_matrix[VIEW_AUDIT_LOGS-Admin] PASSED  [ 40%]
+tests/test_scenarios.py::test_rbac_matrix[MANAGE_USERS-Researcher] PASSED [ 42%]
+tests/test_scenarios.py::test_rbac_matrix[MANAGE_USERS-Lab_Manager] PASSED [ 45%]
+tests/test_scenarios.py::test_rbac_matrix[MANAGE_USERS-Admin] PASSED     [ 48%]
+tests/test_scenarios.py::test_rbac_default_deny PASSED                   [ 51%]
+tests/test_scenarios.py::test_s3_wrong_password_generic_and_lockout PASSED [ 54%]
+tests/test_scenarios.py::test_s4_tampered_ciphertext_rejected_before_execution PASSED [ 57%]
+tests/test_scenarios.py::test_security_failures_revoke_session_after_three PASSED [ 60%]
+tests/test_scenarios.py::test_s5_replay_rejected PASSED                  [ 62%]
+tests/test_scenarios.py::test_s6_expired_session PASSED                  [ 65%]
+tests/test_scenarios.py::test_s7_corrupted_upload_in_transit PASSED      [ 68%]
+tests/test_scenarios.py::test_s7_corrupted_download_in_transit PASSED    [ 71%]
+tests/test_scenarios.py::test_s7_upload_hash_mismatch_and_at_rest_corruption PASSED [ 74%]
+tests/test_scenarios.py::test_s8_disabled_account_with_active_session PASSED [ 77%]
+tests/test_scenarios.py::test_tls12_client_rejected PASSED               [ 80%]
+tests/test_scenarios.py::test_wrong_hostname_rejected_by_client PASSED   [ 82%]
+tests/test_scenarios.py::test_plaintext_after_login_closes_connection PASSED [ 85%]
+tests/test_scenarios.py::test_audit_log_privacy_and_tamper_evidence PASSED [ 88%]
+tests/test_scenarios.py::test_logout_revokes_session_and_is_logged PASSED [ 91%]
+tests/test_scenarios.py::test_admin_reviews_audit_log_without_plaintext PASSED [ 94%]
+tests/test_scenarios.py::test_passwords_stored_as_argon2id PASSED        [ 97%]
+tests/test_scenarios.py::test_nonce_layout_and_direction_separation PASSED [100%]
+
+============================= 35 passed in 9.46s ==============================
